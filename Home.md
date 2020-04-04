@@ -1,1 +1,3 @@
-Welcome to the data-structures wiki!
+## Welcome to the data-structures wiki!
+
+**### Data Structure**
