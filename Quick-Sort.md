@@ -17,3 +17,5 @@ Below are the steps involved in quick sort algorithms:
 * And the **pivot** element will be at its final **sorted** position.
 * The elements to the left and right, may not be sorted.
 * Then we pick sub-arrays, elements on the left of the **pivot** and elements on the right of **pivot**, and we perform **partitioning** on them by choosing a **pivot** in the sub-arrays.
+
+**Note: Quick sort is recursive type algorithm**
