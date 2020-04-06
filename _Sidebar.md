@@ -8,6 +8,7 @@
   * [Bubble Sort](https://github.com/amishra138/data-structures/wiki/Bubble-Sort)
   * [Selection Sort](https://github.com/amishra138/data-structures/wiki/Selection-Sort)
   * [Insertion Sort](https://github.com/amishra138/data-structures/wiki/Insertion-Sort)
+  * [Merge Sort](https://github.com/amishra138/data-structures/wiki/Merge-Sort)
   * [Quick Sort](https://github.com/amishra138/data-structures/wiki/Quick-Sort)
 
 
