@@ -1,4 +1,4 @@
-## Space Complexity
+## Overview
 Whenever a solution to a problem is written some memory is required to complete. For any algorithm memory may be used for the following:
 * Variables (This include the constant values, temporary values)
 * Program Instruction
